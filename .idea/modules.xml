@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/git11-pro.iml" filepath="$PROJECT_DIR$/git11-pro.iml" />
+      <module fileurl="file://$PROJECT_DIR$/git11-pro2/git11-pro2.iml" filepath="$PROJECT_DIR$/git11-pro2/git11-pro2.iml" />
     </modules>
   </component>
 </project>
